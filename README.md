@@ -1,1 +1,1 @@
-# Sct_ML_1
+# Skill Craft technology Task 1 House Price Detection 
